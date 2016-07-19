@@ -8,3 +8,4 @@ Name | Description
 **Database** | This service supports loading and saving data from Box
 **Files** | This service supports uploading, listing and deleting files
 **Logic** | This service contains various [[message actions|Actions]]
+**Listening**| This service supports [[listening to objects|Listening]]
