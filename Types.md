@@ -9,4 +9,4 @@ Name | Description | Database | Listening
 **File** | Representation of a file in box | ✔ |  ✘
 **Folder** | Representation of a folder in box | ✔ |  ✘
 **Task** | Representation of a task in box | ✔ |  ✘
-**Task** | Representation of a Comment in box | ✔ |  ✘
+**Comment** | Representation of a Comment in box | ✔ |  ✘
