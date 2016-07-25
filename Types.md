@@ -6,7 +6,7 @@ The following Types are available for this Service. The Database column indicate
 
 Name | Description | Database | Listening
 ---- | ----------- | :------: | :-------:
-**File** | Representation of a file in box | ✔ |  ✘
-**Folder** | Representation of a folder in box | ✔ |  ✘
+**File** | Representation of a file in box | ✔ |  ✔
+**Folder** | Representation of a folder in box | ✔ |  ✔
 **Task** | Representation of a task in box | ✔ |  ✘
 **Comment** | Representation of a Comment in box | ✔ |  ✘
