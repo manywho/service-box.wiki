@@ -2,6 +2,8 @@
 
 ##### Listening
 
+> This page is written for the upcoming box service v3, and it won't work with v1 or v2.
+
 As part of an executing Flow, it can sometimes be useful to wait for a particular object to be updated.
 
 ## Configuring your Flow
