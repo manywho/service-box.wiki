@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[HowTos]] ▸ **Launch a ManyWho Flow from Box **
+> [Wiki](Home) ▸ [[HowTos]] ▸ **Launch a ManyWho Flow from Box**
 
 ##### Launch a ManyWho Flow from Box
 
