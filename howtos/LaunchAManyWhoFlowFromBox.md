@@ -14,9 +14,12 @@ Create a new attribute with format Dropdown with name flow-id.
 Create a new attribute with format Dropdown with name flow-version-id.
  
 - in the options type the flow-version-id for the flow that you would like to run
- 
-> if your url for the flow is https://flow.manywho.com/67204d5c-6022-474d-8f80-0d576b43d02d/play/default?flow-id=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx&flow-version-id=yyyyyyyy-yyyy-yyyy-yyyy-yyyyyyyyyyyy
-> your flow id is xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx and your flow-version-id is yyyyyyyy-yyyy-yyyy-yyyy-yyyyyyyyyyyy
+
+> Note, how to get flow-id and flow-version-id if your url for the flow looks like this:
+> https://flow.manywho.com/67204d5c-6022-474d-8f80-0d576b43d02d/play/default?flow-id=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx&flow-version-id=yyyyyyyy-yyyy-yyyy-yyyy-yyyyyyyyyyyy
+>
+> flow-id is xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx 
+> flow-version-id is yyyyyyyy-yyyy-yyyy-yyyy-yyyyyyyyyyyy
  
 Click in save
  
