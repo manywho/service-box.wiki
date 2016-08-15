@@ -34,6 +34,6 @@ Click in the file that you want to initialize the flow, click in info tab and se
 
 Click in the file that have a Metadata Execution Flow assigned (e.g. Send File to Support), click in the three point link and then in the sub-menu More Actions select Launch ManyWho Flow.
 
-> The first time you will be request the ability to read from ang write the the file. You can select the option Don't ask me again for this action if you don't want to be asked next time.
+> The first time you will be request the ability to read from and write to the file. You can select the option Don't ask me again for this action if you don't want to be asked next time.
 
 At this moment you will be able to interact with the flow.
