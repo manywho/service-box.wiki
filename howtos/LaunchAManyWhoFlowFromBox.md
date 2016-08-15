@@ -1,0 +1,33 @@
+> [Wiki](Home) ▸ [[HowTos]] ▸ **Launch a ManyWho Flow from Box **
+
+##### Launch a ManyWho Flow from Box
+
+###### Configure a Metadata Execution flow
+
+Create a new metadata (https://app.box.com/master/metadata/templates)
+Use a descriptive name for the new metadata (e.g. Send File to Support) and set the status as visible.
+
+Create a new attribute with format Dropdown with name flow-id. 
+
+- in the options type the flow-id for the flow that you would like to run 
+
+Create a new attribute with format Dropdown with name flow-version-id.
+ 
+- in the options type the flow-version-id for the flow that you would like to run
+ 
+> if your url for the flow is https://flow.manywho.com/67204d5c-6022-474d-8f80-0d576b43d02d/play/default?flow-id=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx&flow-version-id=yyyyyyyy-yyyy-yyyy-yyyy-yyyyyyyyyyyy
+> your flow id is xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx and your flow-version-id is yyyyyyyy-yyyy-yyyy-yyyy-yyyyyyyyyyyy
+ 
+Click in save
+ 
+###### Assign a Metadata Execution Flow to a file
+ 
+Click in the file that you want to initialize the flow, click in info tab and select the Metadata Execution Flow (it is not needed to select flow-id and flow-version-id) close the file.
+ 
+###### Assign a Metadata Execution Flow to a file 
+
+Click in the file that have a Metadata Execution Flow assigned (e.g. Send File to Support), click in the three point link and then in the sub-menu More Actions select Launch ManyWho Flow.
+
+> The first time you will be request the ability to read from ang write the the file. You can select the option Don't ask me again for this action if you don't want to be asked next time.
+
+At this moment you will be able to interact with the flow.
