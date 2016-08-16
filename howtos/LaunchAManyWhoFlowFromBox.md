@@ -32,7 +32,7 @@ Click in save
  
 Click in the file that you want to initialize the flow, click in info tab and select the Metadata Execution Flow (it is not needed to select flow-id and flow-version-id) close the file.
  
-### Assign a Metadata Execution Flow to a file 
+### Execute the flow defined in the file
 
 Click in the file that have a Metadata Execution Flow assigned (e.g. Send File to Support), click in the three point link and then in the sub-menu More Actions select Launch ManyWho Flow.
 
