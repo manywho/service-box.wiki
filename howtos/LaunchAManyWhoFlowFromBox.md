@@ -4,14 +4,16 @@
 
 ###### Configure a Metadata Execution flow
 
+This functionality allow you to execute a flow for a specific file directly from box.
+
 Create a new metadata (https://app.box.com/master/metadata/templates)
 Use a descriptive name for the new metadata (e.g. Send File to Support) and set the status as visible.
 
-Create a new attribute with format Dropdown with name flow-id. 
+Create a new attribute with format Dropdown with name *ManyWho Flow Id*. 
 
 - in the options type the flow-id for the flow that you would like to run 
 
-Create a new attribute with format Dropdown with name flow-version-id.
+Create a new attribute with format Dropdown with name *flow-version-id*.
  
 - in the options type the flow-version-id for the flow that you would like to run
 
@@ -34,3 +36,17 @@ Click in the file that have a Metadata Execution Flow assigned (e.g. Send File t
 > The first time you will be request the ability to read from ang write the the file. You can select the option Don't ask me again for this action if you don't want to be asked next time.
 
 At this moment you will be able to interact with the flow.
+
+
+##### Launch a ManyWho Flow from Box - Using Webhooks
+
+This functionality allow you to launch a flow when a webhook v2 is triggered in box.
+
+The configuration is like in the case before but you need to add a new Dropdown with name *ManyWho Flow Trigger* in the metadata.
+- in the options type the trigger for the file (e.g. FILE.DOWNLOADED)
+
+
+
+
+
+
