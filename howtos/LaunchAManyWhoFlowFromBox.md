@@ -11,20 +11,20 @@ This functionality allow you to execute a flow for a specific file directly from
 Create a new metadata (https://app.box.com/master/metadata/templates)
 Use a descriptive name for the new metadata (e.g. Send File to Support) and set the status as visible.
 
-Create a new attribute with format Dropdown with name *ManyWho Flow Id*. 
+Create a new attribute with format Dropdown with name **flow-id**. 
 
 - in the options type the flow-id for the flow that you would like to run 
 
-Create a new attribute with format Dropdown with name *Flow Version Id*.
+Create a new attribute with format Dropdown with name **flow-version-id**.
  
 - in the options type the flow-version-id for the flow that you would like to run
 
 > Note, how to get flow-id and flow-version-id if your url for the flow looks like this:
 > https://flow.manywho.com/67204d5c-6022-474d-8f80-0d576b43d02d/play/default?flow-id=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx&flow-version-id=yyyyyyyy-yyyy-yyyy-yyyy-yyyyyyyyyyyy
 >
-> *ManyWho Flow Id* is xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx 
+> *flow-id* is xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx 
 >
-> *ManyWho Flow Version Id* is yyyyyyyy-yyyy-yyyy-yyyy-yyyyyyyyyyyy
+> *flow-version-id* is yyyyyyyy-yyyy-yyyy-yyyy-yyyyyyyyyyyy
  
 Click in save
  
