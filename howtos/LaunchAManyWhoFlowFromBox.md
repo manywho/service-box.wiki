@@ -41,13 +41,6 @@ Click in the file that have a Metadata Execution Flow assigned (e.g. Send File t
 At this moment you will be able to interact with the flow.
 
 
-##### Launch a ManyWho Flow from Box - Using Webhooks
-
-This functionality allow you to launch a flow when a webhook v2 is triggered in box.
-
-The configuration is like in the case before but you need to add a new Dropdown with name *ManyWho Flow Trigger* in the metadata.
-- in the options type the trigger for the file (e.g. FILE.DOWNLOADED)
-
 
 
 
