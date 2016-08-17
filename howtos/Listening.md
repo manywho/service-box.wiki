@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[How-Tos]] ▸ **Listening**
+> [Wiki](Home) ▸ [[How Tos|How-Tos]] ▸ **Listening**
 
 ##### Listening
 
