@@ -4,9 +4,9 @@
 
 Some helpful summary information about the various Actions that can be performed.
 
-- [[File Copy|FileCopy]]
-- [[File Move|FileMove]]
-- [[Folder Create|FolderCreate]]
-- [[Task Add Assignment|TaskAddAssignment]]
-- [[Task Create|TaskCreate]]
+- [[File Copy|File-Copy]]
+- [[File Move|File-Move]]
+- [[Folder Create|Folder-Create]]
+- [[Task Add Assignment|Task-Add-Assignment]]
+- [[Task Create|Task-Create]]
 

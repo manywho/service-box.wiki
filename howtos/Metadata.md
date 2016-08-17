@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[HowTos]] ▸ **Metadata**
+> [Wiki](Home) ▸ [[How-Tos]] ▸ **Metadata**
 
 ##### Metadata (Beta)
 
