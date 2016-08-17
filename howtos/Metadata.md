@@ -7,7 +7,7 @@
 
 ###### Create a template in box
 
-You can list all your available templates or create a new one from the **Admin Console** in the section [Work processes|https://app.box.com/master/metadata/templates]
+You can list all your available templates or create a new one from the **Admin Console** in the section [Work processes](https://app.box.com/master/metadata/templates)
 
 ###### Update the service
 
