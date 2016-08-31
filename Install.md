@@ -12,4 +12,4 @@ For some functionality (as metadata and webhooks) it is needed to authorise serv
 
 Insert the Api Key **y86x8rnhjb4x4n659vqo9h15jg1bu0o2** and click in **Authorize**
 
-The app https://app.box.com/services/manywho_server-to-server will be authorised after this steps
+The app https://app.box.com/services/manywho_server-to-server will be authorised after these steps
