@@ -13,10 +13,13 @@ You can list all your available templates or create a new one from the **Admin C
 
 After you update the service you will notice that your template is available as a Type and the name will look like "Metadata: name_of_your_template"
 
-###### Load metadata
+###### Load Metadata
 
 You can use filters for load the metadata.
 
 > A Metadata object can not be filter by unique identifier
 
+###### Save Metadata
 
+You can create a new Metadata and assign it to a File, also you can update an existing Metadata for a file.
+In both cases you should use **Save**
