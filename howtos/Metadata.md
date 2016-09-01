@@ -4,6 +4,7 @@
 
 > Metadata functionality is currently in beta at box, and can change in the future.
 
+To use Metadata template you will need an enterprise account, also you will need to configure the service with this enterprise account, you have more information in the section [[Install|Install]].
 
 ###### Create a template in box
 
