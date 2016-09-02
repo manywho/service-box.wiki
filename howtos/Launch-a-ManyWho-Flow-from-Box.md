@@ -47,7 +47,7 @@ The webhook-target-id is the id of the item that have triggered the event, while
 
 ✔ working
 
-✘ not working
+✘ not supported by ManyWho at the moment
 
 ❓ supported in box, but not tested
 
@@ -60,7 +60,7 @@ The webhook-target-id is the id of the item that have triggered the event, while
 |FILE.PREVIEWED |✔    |❓     |file |   
 |FILE.DOWNLOADED|✔    |❓     |file |
 |FILE.TRASHED   |✘    |❓     | |
-|FILE.DELETED   |❓    |❓     | |
+|FILE.DELETED   |✘    |❓     | |
 |FILE.RESTORED  |❓    |❓     | |
 |FILE.COPIED    |❓    |❓     | |
 |FILE.MOVED     |❓    |❓     | |
