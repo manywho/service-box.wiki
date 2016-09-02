@@ -45,7 +45,7 @@ This will execute the flow but without create any trigger in box.
 The target flow will receive two inputs, webhook-target-type and webhook-target-id. 
 The webhook-target-id is the id of the item that have triggered the event, while the webhook-target-type is the type of item that have triggered the event.
 
-✔ working
+✔ supported by ManyWho
 
 ✘ not supported by ManyWho at the moment
 
