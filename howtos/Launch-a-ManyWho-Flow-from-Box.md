@@ -40,7 +40,43 @@ This will execute the flow but without create any trigger in box.
 
 
 
+##  Supported Triggers for flows:
 
+The target flow will receive two inputs, webhook-target-type and webhook-target-id. 
+The webhook-target-id is the id of the item that have triggered the event, while the webhook-target-type is the type of item that have triggered the event.
+
+✔ working
+✘ not working
+❓ supported in box, but not tested
+❎ not supported in box
+
+|Trigger    	|File  |Folder |webhook-target-type |
+| ------------- |------ | ----- | -----------------|
+|FILE.UPLOADED  |❎    |❓     | |     
+|FILE.PREVIEWED |❓    |❓     | |   
+|FILE.DOWNLOADED|✔    |❓     |file   |
+|FILE.TRASHED   |❓    |❓     | |
+|FILE.DELETED   |❓    |❓     | |
+|FILE.RESTORED  |❓    |❓     | |
+|FILE.COPIED    |❓    |❓     | |
+|FILE.MOVED     |❓    |❓     | |
+|FILE.LOCKED    |❓    |❓     | |
+|FILE.UNLOCKED  |❓    |❓     | |
+|COMMENT.CREATED|❓    |❓     | |
+|COMMENT.UPDATED|❓    |❓     | |
+|COMMENT.DELETED|❓    |❓     | |
+|TASK_ASSIGNMENT.CREATED|✔    |❓     |task_assignments |
+|TASK_ASSIGNMENT.UPDATED|✔    |❓     |task_assignments |
+|METADATA_INSTANCE.CREATED|❓    |❓     | |
+|METADATA_INSTANCE.UPDATED|❓    |❓     | |
+|METADATA_INSTANCE.DELETED |❓    |❓     | |
+|FOLDER.CREATED|❎    |❓     | |
+|FOLDER.DOWNLOADED|❎    |❓     | |
+|FOLDER.RESTORED|❎    |❓     | |
+|FOLDER.DELETED|❎    |❓     | |
+|FOLDER.COPIED|❎    |❓     | |
+|FOLDER.MOVED|❎    |❓     | |
+|WEBHOOK.DELETED|❎  |❎     | |
 
 
 
