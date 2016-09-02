@@ -50,7 +50,7 @@ attributes | Key/Value pairs | Additional attributes that can help the Service m
 ? supported in box, but not tested
 - not supported in box
 
-||Trigger    	|File  |Folder |webhook_target_type |
+|Trigger    	|File  |Folder |webhook_target_type |
 | ------------- |------ | ----- | -----------------|
 |FILE.UPLOADED  |-    |?     | |     
 |FILE.PREVIEWED |?    |?     | |   
