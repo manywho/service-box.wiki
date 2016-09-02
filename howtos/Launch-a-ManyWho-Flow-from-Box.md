@@ -66,9 +66,9 @@ The webhook-target-id is the id of the item that have triggered the event, while
 |FILE.MOVED     |✔    |❓     |file |
 |FILE.LOCKED    |❓    |❓     | |
 |FILE.UNLOCKED  |❓    |❓     | |
-|COMMENT.CREATED|❓    |❓     | |
-|COMMENT.UPDATED|❓    |❓     | |
-|COMMENT.DELETED|❓    |❓     | |
+|COMMENT.CREATED|✘    |❓     | |
+|COMMENT.UPDATED|✘    |❓     | |
+|COMMENT.DELETED|✘    |❓     | |
 |TASK_ASSIGNMENT.CREATED|✔    |❓     |task_assignments |
 |TASK_ASSIGNMENT.UPDATED|✔    |❓     |task_assignments |
 |METADATA_INSTANCE.CREATED|❓    |❓     | |
