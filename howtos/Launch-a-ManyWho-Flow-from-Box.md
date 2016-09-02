@@ -57,8 +57,8 @@ The webhook-target-id is the id of the item that have triggered the event, while
 |Trigger    	|File  |Folder |webhook-target-type |
 | ------------- |------ | ----- | -----------------|
 |FILE.UPLOADED  |❎    |❓     | |     
-|FILE.PREVIEWED |❓    |❓     | |   
-|FILE.DOWNLOADED|✔    |❓     |file   |
+|FILE.PREVIEWED |✔    |❓     |file |   
+|FILE.DOWNLOADED|✔    |❓     |file |
 |FILE.TRASHED   |❓    |❓     | |
 |FILE.DELETED   |❓    |❓     | |
 |FILE.RESTORED  |❓    |❓     | |
