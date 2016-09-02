@@ -53,6 +53,7 @@ The webhook-target-id is the id of the item that have triggered the event, while
 
 ❎ not supported in box
 
+
 |Trigger    	|File  |Folder |webhook-target-type |
 | ------------- |------ | ----- | -----------------|
 |FILE.UPLOADED  |❎    |❓     | |     
