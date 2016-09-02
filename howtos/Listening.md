@@ -52,11 +52,11 @@ attributes | Key/Value pairs | Additional attributes that can help the Service m
 
 ❓ supported in box, but not tested
 
-- not supported in box
+❎ not supported in box
 
 |Trigger    	|File  |Folder |webhook_target_type |
 | ------------- |------ | ----- | -----------------|
-|FILE.UPLOADED  |-    |?     | |     
+|FILE.UPLOADED  |❎    |?     | |     
 |FILE.PREVIEWED |?    |?     | |   
 |FILE.DOWNLOADED|✔    |?     |file   |
 |FILE.TRASHED   |?    |?     | |
@@ -74,10 +74,10 @@ attributes | Key/Value pairs | Additional attributes that can help the Service m
 |METADATA_INSTANCE.CREATED|?    |?     | |
 |METADATA_INSTANCE.UPDATED|?    |?     | |
 |METADATA_INSTANCE.DELETED |?    |?     | |
-|FOLDER.CREATED|-    |?     | |
-|FOLDER.DOWNLOADED|-    |?     | |
-|FOLDER.RESTORED|-    |?     | |
-|FOLDER.DELETED|-    |?     | |
-|FOLDER.COPIED|-    |?     | |
-|FOLDER.MOVED|-    |?     | |
-|WEBHOOK.DELETED|-  |-     | |
+|FOLDER.CREATED|❎    |?     | |
+|FOLDER.DOWNLOADED|❎    |?     | |
+|FOLDER.RESTORED|❎    |?     | |
+|FOLDER.DELETED|❎    |?     | |
+|FOLDER.COPIED|❎    |?     | |
+|FOLDER.MOVED|❎    |?     | |
+|WEBHOOK.DELETED|❎  |❎     | |
