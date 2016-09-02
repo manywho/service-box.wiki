@@ -46,9 +46,9 @@ attributes | Key/Value pairs | Additional attributes that can help the Service m
 
 ##  Supported listeners:
 
-✔ working
+✔ supported by ManyWho
 
-✘ not working
+✘ not supported by ManyWho at the moment
 
 ❓ supported in box, but not tested
 
