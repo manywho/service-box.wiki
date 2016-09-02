@@ -62,7 +62,7 @@ The webhook-target-id is the id of the item that have triggered the event, while
 |FILE.TRASHED   |✘    |❓     | |
 |FILE.DELETED   |✘    |❓     | |
 |FILE.RESTORED  |❓    |❓     | |
-|FILE.COPIED    |❓    |❓     | |
+|FILE.COPIED    |✔    |❓     |file |
 |FILE.MOVED     |❓    |❓     | |
 |FILE.LOCKED    |❓    |❓     | |
 |FILE.UNLOCKED  |❓    |❓     | |
