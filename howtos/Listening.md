@@ -45,35 +45,35 @@ valueElementToReferenceForListeningId | String: GUID | The unique identifier for
 attributes | Key/Value pairs | Additional attributes that can help the Service make decisions about how best to execute the listener. This allows developers to extend our metadata as needed.
 
 ##  Supported listeners:
-(/) working
-(x) not working
-(?) supported in box, but not tested
-(-) not supported in box
+✔ working
+✘ not working
+? supported in box, but not tested
+- not supported in box
 
 ||Trigger    	|File  |Folder |webhook_target_type |
 | ------------- |------ | ----- | -----------------|
-|FILE.UPLOADED  |(-)    |(?)     | |     
-|FILE.PREVIEWED |(?)    |(?)     | |   
-|FILE.DOWNLOADED|(/)    |(?)     |file   |
-|FILE.TRASHED   |(?)    |(?)     | |
-|FILE.DELETED   |(?)    |(?)     | |
-|FILE.RESTORED  |(?)    |(?)     | |
-|FILE.COPIED    |(?)    |(?)     | |
-|FILE.MOVED     |(?)    |(?)     | |
-|FILE.LOCKED    |(?)    |(?)     | |
-|FILE.UNLOCKED  |(?)    |(?)     | |
-|COMMENT.CREATED|(?)    |(?)     | |
-|COMMENT.UPDATED|(?)    |(?)     | |
-|COMMENT.DELETED|(?)    |(?)     | |
-|TASK_ASSIGNMENT.CREATED|(/)    |(?)     |task_assignments |
-|TASK_ASSIGNMENT.UPDATED|(/)    |(?)     |task_assignments |
-|METADATA_INSTANCE.CREATED|(?)    |(?)     | |
-|METADATA_INSTANCE.UPDATED|(?)    |(?)     | |
-|METADATA_INSTANCE.DELETED |(?)    |(?)     | |
-|FOLDER.CREATED|(-)    |(?)     | |
-|FOLDER.DOWNLOADED|(-)    |(?)     | |
-|FOLDER.RESTORED|(-)    |(?)     | |
-|FOLDER.DELETED|(-)    |(?)     | |
-|FOLDER.COPIED|(-)    |(?)     | |
-|FOLDER.MOVED|(-)    |(?)     | |
-|WEBHOOK.DELETED|(-)  |(-)     | |
+|FILE.UPLOADED  |-    |?     | |     
+|FILE.PREVIEWED |?    |?     | |   
+|FILE.DOWNLOADED|✔    |?     |file   |
+|FILE.TRASHED   |?    |?     | |
+|FILE.DELETED   |?    |?     | |
+|FILE.RESTORED  |?    |?     | |
+|FILE.COPIED    |?    |?     | |
+|FILE.MOVED     |?    |?     | |
+|FILE.LOCKED    |?    |?     | |
+|FILE.UNLOCKED  |?    |?     | |
+|COMMENT.CREATED|?    |?     | |
+|COMMENT.UPDATED|?    |?     | |
+|COMMENT.DELETED|?    |?     | |
+|TASK_ASSIGNMENT.CREATED|✔    |?     |task_assignments |
+|TASK_ASSIGNMENT.UPDATED|✔    |?     |task_assignments |
+|METADATA_INSTANCE.CREATED|?    |?     | |
+|METADATA_INSTANCE.UPDATED|?    |?     | |
+|METADATA_INSTANCE.DELETED |?    |?     | |
+|FOLDER.CREATED|-    |?     | |
+|FOLDER.DOWNLOADED|-    |?     | |
+|FOLDER.RESTORED|-    |?     | |
+|FOLDER.DELETED|-    |?     | |
+|FOLDER.COPIED|-    |?     | |
+|FOLDER.MOVED|-    |?     | |
+|WEBHOOK.DELETED|-  |-     | |
