@@ -56,7 +56,7 @@ attributes | Key/Value pairs | Additional attributes that can help the Service m
 
 |Trigger    	|File  |Folder |
 | ------------- |------ | ----- |
-|FILE.UPLOADED  |❎    |❓     | 
+|FILE.UPLOADED  |❎    |✘     | 
 |FILE.PREVIEWED |❓    |❓     |
 |FILE.DOWNLOADED|✔    |❓     |
 |FILE.TRASHED   |❓    |❓     |
