@@ -45,9 +45,13 @@ valueElementToReferenceForListeningId | String: GUID | The unique identifier for
 attributes | Key/Value pairs | Additional attributes that can help the Service make decisions about how best to execute the listener. This allows developers to extend our metadata as needed.
 
 ##  Supported listeners:
+
 ✔ working
+
 ✘ not working
+
 ? supported in box, but not tested
+
 - not supported in box
 
 |Trigger    	|File  |Folder |webhook_target_type |
