@@ -46,8 +46,11 @@ The target flow will receive two inputs, webhook-target-type and webhook-target-
 The webhook-target-id is the id of the item that have triggered the event, while the webhook-target-type is the type of item that have triggered the event.
 
 ✔ working
+
 ✘ not working
+
 ❓ supported in box, but not tested
+
 ❎ not supported in box
 
 |Trigger    	|File  |Folder |webhook-target-type |
