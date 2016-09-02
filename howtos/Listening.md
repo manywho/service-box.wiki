@@ -54,30 +54,30 @@ attributes | Key/Value pairs | Additional attributes that can help the Service m
 
 ❎ not supported in box
 
-|Trigger    	|File  |Folder |webhook_target_type |
-| ------------- |------ | ----- | -----------------|
-|FILE.UPLOADED  |❎    |❓     | |     
-|FILE.PREVIEWED |❓    |❓     | |   
-|FILE.DOWNLOADED|✔    |❓     |file   |
-|FILE.TRASHED   |❓    |❓     | |
-|FILE.DELETED   |❓    |❓     | |
-|FILE.RESTORED  |❓    |❓     | |
-|FILE.COPIED    |❓    |❓     | |
-|FILE.MOVED     |❓    |❓     | |
-|FILE.LOCKED    |❓    |❓     | |
-|FILE.UNLOCKED  |❓    |❓     | |
-|COMMENT.CREATED|❓    |❓     | |
-|COMMENT.UPDATED|❓    |❓     | |
-|COMMENT.DELETED|❓    |❓     | |
-|TASK_ASSIGNMENT.CREATED|✔    |❓     |task_assignments |
-|TASK_ASSIGNMENT.UPDATED|✔    |❓     |task_assignments |
-|METADATA_INSTANCE.CREATED|❓    |❓     | |
-|METADATA_INSTANCE.UPDATED|❓    |❓     | |
-|METADATA_INSTANCE.DELETED |❓    |❓     | |
-|FOLDER.CREATED|❎    |❓     | |
-|FOLDER.DOWNLOADED|❎    |❓     | |
-|FOLDER.RESTORED|❎    |❓     | |
-|FOLDER.DELETED|❎    |❓     | |
-|FOLDER.COPIED|❎    |❓     | |
-|FOLDER.MOVED|❎    |❓     | |
-|WEBHOOK.DELETED|❎  |❎     | |
+|Trigger    	|File  |Folder |
+| ------------- |------ | ----- |
+|FILE.UPLOADED  |❎    |❓     | 
+|FILE.PREVIEWED |❓    |❓     |
+|FILE.DOWNLOADED|✔    |❓     |
+|FILE.TRASHED   |❓    |❓     |
+|FILE.DELETED   |❓    |❓     |
+|FILE.RESTORED  |❓    |❓     |
+|FILE.COPIED    |❓    |❓     |
+|FILE.MOVED     |❓    |❓     |
+|FILE.LOCKED    |❓    |❓     |
+|FILE.UNLOCKED  |❓    |❓     |
+|COMMENT.CREATED|❓    |❓     |
+|COMMENT.UPDATED|❓    |❓     |
+|COMMENT.DELETED|❓    |❓     |
+|TASK_ASSIGNMENT.CREATED|✔    |❓     |
+|TASK_ASSIGNMENT.UPDATED|✔    |❓     |
+|METADATA_INSTANCE.CREATED|❓    |❓     |
+|METADATA_INSTANCE.UPDATED|❓    |❓     |
+|METADATA_INSTANCE.DELETED |❓    |❓     |
+|FOLDER.CREATED|❎    |❓     |
+|FOLDER.DOWNLOADED|❎    |❓     |
+|FOLDER.RESTORED|❎    |❓     |
+|FOLDER.DELETED|❎    |❓     |
+|FOLDER.COPIED|❎    |❓     |
+|FOLDER.MOVED|❎    |❓     |
+|WEBHOOK.DELETED|❎  |❎     |
