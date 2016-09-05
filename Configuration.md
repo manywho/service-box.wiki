@@ -15,4 +15,4 @@ When installing the Service, you should use the following settings:
 
 Name | Type | Required | Description
 ---- | ---- | :------: | -----------
-Enterprise Id | String | ✔ | You need to get this value from the box Admin Console.
+Enterprise Id | String | ✘ | You need to get this value from the box Admin Console.
