@@ -69,8 +69,8 @@ attributes | Key/Value pairs | Additional attributes that can help the Service m
 |COMMENT.CREATED|❓    |❓     |
 |COMMENT.UPDATED|❓    |❓     |
 |COMMENT.DELETED|❓    |❓     |
-|TASK_ASSIGNMENT.CREATED|❓    |❓     |
-|TASK_ASSIGNMENT.UPDATED|❓    |❓     |
+|TASK_ASSIGNMENT.CREATED|✔    |✔     |
+|TASK_ASSIGNMENT.UPDATED|✔    |✔     |
 |METADATA_INSTANCE.CREATED|❓    |❓     |
 |METADATA_INSTANCE.UPDATED|❓    |❓     |
 |METADATA_INSTANCE.DELETED |❓    |❓     |
