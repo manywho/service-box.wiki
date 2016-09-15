@@ -15,4 +15,6 @@ When installing the Service, you should use the following settings:
 
 Name | Type | Required | Description
 ---- | ---- | :------: | -----------
-Enterprise Id | String | ✘ | You need to get this value from the box Admin Console.
+Enterprise Id | String | ✘ | * You need to get this value from the box Admin Console.
+
+*If you provide Enterprise Id you will need to authorize the server-to-server App, follow the instructions in the [[Install|Install]] section.
