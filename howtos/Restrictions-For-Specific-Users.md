@@ -28,13 +28,13 @@ Copy the Response in the request, the request authorization will look like the f
 }
 ````
 
-modify globalAuthenticationType to
+Modify globalAuthenticationType to
 
 ````
     "globalAuthenticationType": "SPECIFIED",
 ````
 
-modify users to (where 123456789 is the id of the account of the user that we would like to provide access)
+Modify users to (where 123456789 is the id of the account of the user that you would like to provide access)
 
 ````
     "users: "[
@@ -51,4 +51,4 @@ modify users to (where 123456789 is the id of the account of the user that we wo
 ````
 
 Make a POST to api/draw/1/flow with the modification request.
-After these changes the user 123456789 will be the only one in have access to run your flow.
+After these changes the user 123456789 will be the only one allowed to run your flow.
