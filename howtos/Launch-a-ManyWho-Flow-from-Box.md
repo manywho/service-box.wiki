@@ -4,13 +4,9 @@
 
 > This page is written for the upcoming box service v3, and it won't work with v1 or v2.
 
-## Add a ManyWho Flow as a Listener
-
 You can add this Flow as a Listener, using the menu of the ManyWho App. 
 
 ### Simple (Without using Metadata)
-
-#### Launch a ManyWho Flow from box Without Metadata
 
 Click in the three point link of some file, and then in the sub-menu - More - Actions - Launch ManyWho Flow(directly). In the ManyWho Flow add the url of the flow, in the "Event Trigger" the name of once of the supported triggers for file. Click in Okay.
 
