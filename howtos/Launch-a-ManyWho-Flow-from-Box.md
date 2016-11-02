@@ -4,11 +4,21 @@
 
 > This page is written for the upcoming box service v3, and it won't work with v1 or v2.
 
-### Add a ManyWho Flow as a listener
+## Add a ManyWho Flow as a Listener
 
-This process allow you to add a flow as a listener for the new box webhooks v2.
+You can add this Flow as a Listener, using the menu of the ManyWho App. 
 
-Create a new metadata (https://app.box.com/master/metadata/templates)
+### Simple (Without using Metadata)
+
+#### Launch a ManyWho Flow from box Without Metadata
+
+Click in the three point link of some file, and then in the sub-menu - More - Actions - Launch ManyWho Flow(directly). In the ManyWho Flow add the url of the flow, in the "Event Trigger" the name of once of the supported triggers for file. Click in Okay.
+
+### Using Metadata
+
+You can organize your flow Listener Assignations using Metadata, also with this method you can reuse the configuration with a couple of clicks.
+
+Create a new metadata template (https://app.box.com/master/metadata/templates)
 Use a descriptive name for the new metadata (e.g. Send File to Support) and set the status as visible.
 
 Create a new attribute with format Dropdown with name **ManyWho Flow Uri** (this will be the flow that will be executed, you can add an input webhook-target-type and webhook-target-id to have more information about the item that trigger the flow ). 
@@ -28,22 +38,16 @@ Click in save
  
 Click in the file that you want to initialize the flow, click in info tab and select the Metadata Execution Flow (it is not needed to select ManyWho Flow Uri) close the file.
  
-### Execute the flow defined in the file
+#### Execute the flow defined in the file
 
 Click in the file that have a Metadata Execution Flow assigned (e.g. Send File to Support), click in the three point link and then in the sub-menu More Actions select Launch ManyWho Flow.
 
-### Run the flow without use of webhooks
 
-If you need to run directly the flow without the use of webhooks you can do exactly the same as above but without create the **ManyWho Flow Trigger** in the metadata.
-This will execute the flow but without create any trigger in box.
+##  Creating the flow target:
 
-
-
-
-##  Supported Triggers for flows:
-
-The target flow will receive two inputs, webhook-target-type and webhook-target-id. 
-The webhook-target-id is the id of the item that have triggered the event, while the webhook-target-type is the type of item that have triggered the event.
+When the file or folder trigger the webhook, your target flow will be called. The target flow will receive two inputs, "Box Target Item Type" and "Box Target Item ID". 
+The "Box Target Item ID" is the id of the item that have triggered the event, while the "Box Target Item Type" is the type of item that have triggered the event. 
+These values need to be defined in your flow as String and the Access need to be Input.
 
 ✔ supported by ManyWho
 
