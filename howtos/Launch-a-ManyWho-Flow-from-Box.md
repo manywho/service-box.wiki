@@ -17,7 +17,7 @@ You can organize your flow Listener Assignations using Metadata, also with this 
 Create a new metadata template (https://app.box.com/master/metadata/templates)
 Use a descriptive name for the new metadata (e.g. Send File to Support) and set the status as visible.
 
-Create a new attribute with format Dropdown with name **ManyWho Flow Uri** (this will be the flow that will be executed, you can add an input webhook-target-type and webhook-target-id to have more information about the item that trigger the flow ). 
+Create a new attribute with format Dropdown with name **ManyWho Flow Uri**
 
 - in the options type the flow uri for the flow that you would like to run 
 
@@ -30,7 +30,7 @@ Create a new attribute with format Dropdown with name **ManyWho Flow Trigger**
 
 Click in save
  
-### Assign a Metadata Execution Flow to a file
+#### Assign a Metadata Execution Flow to a file
  
 Click in the file that you want to initialize the flow, click in info tab and select the Metadata Execution Flow (it is not needed to select ManyWho Flow Uri) close the file.
  
@@ -41,9 +41,9 @@ Click in the file that have a Metadata Execution Flow assigned (e.g. Send File t
 
 ##  Creating the flow target:
 
-When the file or folder trigger the webhook, your target flow will be called. The target flow will receive two inputs, "Box Target Item Type" and "Box Target Item ID". 
-The "Box Target Item ID" is the id of the item that have triggered the event, while the "Box Target Item Type" is the type of item that have triggered the event. 
-These values need to be defined in your flow as String and the Access need to be Input.
+When the file or folder trigger the webhook, your target flow will be called. The target flow will receive two inputs, "Box Target Item Type" and "Box Target Item ID". The "Box Target Item ID" is the id of the item that have triggered the event, while the "Box Target Item Type" is the type of item that have triggered the event. These values need to be defined in your flow as String and the Access need to be Input. The way that you build the target flow is the same if you choose to use Metadata or you don't use it.
+
+Trigger Supported:
 
 ✔ supported by ManyWho
 
