@@ -4,21 +4,6 @@
 
 > This page is written for the upcoming box service v3, and it won't work with v1 or v2.
 
-You can add this Flow as a Listener, using the menu of the ManyWho App. 
-
-### Simple (Without using Metadata)
-
-Click in the three point link of some file, and then in the sub-menu - More - Actions - Launch ManyWho Flow(directly). In the  ManyWho Flow Uri add the uri of the flow, in the "Event Trigger" the name of once of the supported triggers for file. Click in Okay.
-
-> your ManyWho Flow Uri should look like this:
-> https://flow.manywho.com/67204d5c-6022-474d-8f80-0d576b43d02d/play/default?flow-id=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx&flow-version-id=yyyyyyyy-yyyy-yyyy-yyyy-yyyyyyyyyyyy
->
-> e.g. Event Trigger FILE.DOWNLOADED
->
-
-Click in save
-
-
 ### Using Metadata
 
 You can organize your flow Listener Assignations using Metadata, also with this method you can reuse the configuration with a couple of clicks.
